@@ -1,0 +1,144 @@
+<!DOCTYPE html>**
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse Menu</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #fdfdfd;
+    }
+
+    header {
+      background-color: #ff4d4d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .menu-item {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.03);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .item-details {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .item-details h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .item-details p {
+      margin: 5px 0;
+      color: #888;
+    }
+
+    .item-details button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ff4d4d;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .item-details button:hover {
+      background-color: #e60000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Browse Our Menu</header>
+
+  <div class="menu-container">
+
+    <div class="menu-item">
+      <img src="https://source.unsplash.com/400x300/?pizza" alt="Pizza">
+      <div class="item-details">
+        <h3>Margherita Pizza</h3>
+        <p>$9.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://source.unsplash.com/400x300/?burger" alt="Burger">
+      <div class="item-details">
+        <h3>Cheese Burger</h3>
+        <p>$7.49</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://source.unsplash.com/400x300/?pasta" alt="Pasta">
+      <div class="item-details">
+        <h3>Spaghetti Carbonara</h3>
+        <p>$8.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://source.unsplash.com/400x300/?sushi" alt="Sushi">
+      <div class="item-details">
+        <h3>Salmon Sushi</h3>
+        <p>$12.49</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://source.unsplash.com/400x300/?salad" alt="Salad">
+      <div class="item-details">
+        <h3>Caesar Salad</h3>
+        <p>$6.50</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://source.unsplash.com/400x300/?dessert" alt="Dessert">
+      <div class="item-details">
+        <h3>Chocolate Cake</h3>
+        <p>$4.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
